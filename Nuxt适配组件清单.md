@@ -26,7 +26,7 @@ BullentinBoard ConfigProvider Crop DialogSelect FilterPanel FloatBar Fullscreen 
 
 # 二、未适配组件
 
-2、PopUpload（第三方包StreamSaver不支持SSR）
-3、FileUpload（第三方包StreamSaver不支持SSR）
+1、PopUpload（第三方包StreamSaver不支持SSR）
+2、FileUpload（第三方包StreamSaver不支持SSR）
 
 
